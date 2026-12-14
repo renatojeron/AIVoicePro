@@ -1,0 +1,81 @@
+AI VOICE PRO - resultados dos testes (compilação de verificação em Linux, GCC 13 / JUCE 8.0.4)
+Data: 2026-12-13
+
+=== Bancada offline (voz de teste com ruido, hum de 50 Hz e ressonancia de microfone em 2,6 kHz) ===
+Voz de teste: testaudio/mic48.wav  (48000 Hz, 15.9 s)
+
+1) Latencia e transparencia (AMOUNT = 0)
+  [ok] 44100 Hz: latencia informada 97, medida 98 amostras (2.20 ms)
+  [ok] 48000 Hz: latencia informada 103, medida 104 amostras (2.15 ms)
+  [ok] 88200 Hz: latencia informada 163, medida 163 amostras (1.85 ms)
+  [ok] 96000 Hz: latencia informada 175, medida 175 amostras (1.82 ms)
+  [ok] AMOUNT 0 e neutro: desvio maximo entre bandas 200 Hz-20 kHz = 0.00 dB
+
+2) Presets em todas as taxas de amostragem (voz de teste)
+   Entrada: RMS -25.8 dBFS, pico -6.3 dBFS, variacao de nivel 2.63 dB
+   preset                     SR     RMS    pico  var.dB | delta por banda dB: <200 200-500 0.5-2k 2-5k 5-10k >10k
+   ELEVENLABS INSPIRED     44100   -23.5   -2.72    2.45 |   +2.6   +0.7   -0.9   -1.3   +1.6   +2.2
+   AI METALLIC             44100   -23.5   -2.36    2.44 |   +2.5   +0.4   -0.9   -0.5   +2.4   +3.4
+   AI WARM                 44100   -23.7   -3.51    2.41 |   +2.7   +1.0   -1.0   -2.3   +0.7   +1.4
+   AI NARRATOR             44100   -23.1   -2.62    2.43 |   +2.7   +0.8   -1.0   -1.7   +1.3   +1.9
+   AI RADIO                44100   -21.9   -1.00    2.48 |   +3.0   +0.4   -1.1   -0.8   +2.1   +3.0
+   AI DEEP                 44100   -22.8   -2.73    2.43 |   +3.0   +0.8   -1.1   -2.1   +1.2   +2.0
+   AI CRYSTAL              44100   -23.8   -2.62    2.46 |   +2.4   +0.3   -0.9   -0.5   +2.5   +3.5
+   AI NATURAL              44100   -25.4   -4.58    2.48 |   +1.2   +0.5   -0.4   -0.7   +0.5   +0.9
+   ELEVENLABS INSPIRED     48000   -23.5   -2.65    2.44 |   +2.6   +0.7   -0.9   -1.3   +1.5   +2.1
+   AI METALLIC             48000   -23.5   -2.25    2.42 |   +2.5   +0.3   -0.9   -0.5   +2.4   +3.2
+   AI WARM                 48000   -23.7   -3.47    2.40 |   +2.7   +1.0   -1.0   -2.3   +0.7   +1.3
+   AI NARRATOR             48000   -23.1   -2.49    2.41 |   +2.7   +0.8   -1.0   -1.7   +1.3   +1.8
+   AI RADIO                48000   -21.9   -1.11    2.47 |   +3.0   +0.5   -1.1   -0.8   +2.0   +2.8
+   AI DEEP                 48000   -22.8   -2.61    2.41 |   +3.1   +0.9   -1.1   -2.1   +1.1   +1.8
+   AI CRYSTAL              48000   -23.8   -2.52    2.43 |   +2.4   +0.3   -0.9   -0.5   +2.5   +3.4
+   AI NATURAL              48000   -25.4   -4.53    2.47 |   +1.2   +0.5   -0.4   -0.8   +0.4   +0.9
+   ELEVENLABS INSPIRED     88200   -23.5   -2.67    2.45 |   +2.6   +0.7   -0.9   -1.3   +1.7   +2.3
+   AI METALLIC             88200   -23.5   -2.12    2.43 |   +2.4   +0.3   -0.9   -0.5   +2.6   +3.3
+   AI WARM                 88200   -23.7   -3.52    2.41 |   +2.7   +1.0   -1.0   -2.3   +0.8   +1.5
+   AI NARRATOR             88200   -23.1   -2.54    2.42 |   +2.7   +0.8   -1.0   -1.7   +1.4   +2.0
+   AI RADIO                88200   -21.9   -1.00    2.48 |   +3.0   +0.4   -1.1   -0.9   +2.3   +3.0
+   AI DEEP                 88200   -22.8   -2.62    2.42 |   +3.0   +0.8   -1.1   -2.2   +1.3   +2.0
+   AI CRYSTAL              88200   -23.8   -2.45    2.45 |   +2.4   +0.3   -0.9   -0.5   +2.7   +3.5
+   AI NATURAL              88200   -25.4   -4.57    2.48 |   +1.2   +0.5   -0.4   -0.8   +0.4   +0.9
+   ELEVENLABS INSPIRED     96000   -23.5   -2.68    2.45 |   +2.6   +0.7   -0.9   -1.3   +1.7   +2.3
+   AI METALLIC             96000   -23.5   -2.22    2.43 |   +2.4   +0.3   -0.9   -0.5   +2.6   +3.3
+   AI WARM                 96000   -23.7   -3.48    2.41 |   +2.7   +1.0   -1.0   -2.3   +0.8   +1.4
+   AI NARRATOR             96000   -23.1   -2.54    2.42 |   +2.7   +0.8   -1.0   -1.7   +1.4   +2.0
+   AI RADIO                96000   -21.9   -1.00    2.47 |   +3.0   +0.4   -1.1   -0.9   +2.2   +2.9
+   AI DEEP                 96000   -22.8   -2.62    2.42 |   +3.1   +0.8   -1.1   -2.2   +1.3   +2.0
+   AI CRYSTAL              96000   -23.8   -2.50    2.44 |   +2.4   +0.3   -0.9   -0.5   +2.7   +3.5
+   AI NATURAL              96000   -25.4   -4.53    2.48 |   +1.2   +0.5   -0.4   -0.8   +0.4   +0.9
+   (bandas mostradas relativas ao RMS total: mostra o equilibrio tonal, nao o volume)
+  [ok] CPU: pior caso 8.12% de um nucleo (fator tempo real 0.0812)
+
+3) Uniformidade: voz com trecho 10 dB mais baixo
+  [ok] diferenca entre metades: entrada 10.4 dB -> saida 2.6 dB
+
+4) Robustez
+  [ok] entrada quente + OUTPUT +12 dB: pico de saida -1.00 dBFS (teto -1)
+  [ok] onda quadrada 0 dBFS, bloco de 1 amostra: pico -1.00 dBFS
+  [ok] silencio -> saida -180.0 dBFS de pico, CPU 2.53%
+  [ok] automacao aleatoria + bypass: sem NaN, pico -1.72 dBFS, maior salto entre amostras 0.260
+  [ok] estereo: diferenca L/R maxima 0.00e+00
+  [ok] bypass: diferenca maxima para a entrada atrasada 5.96e-08
+
+TODOS OS TESTES PASSARAM (0 falhas)
+
+=== Teste de host (carrega o .vst3 compilado) ===
+  [ok] VST3 encontrado e descrito pelo host: AI VOICE PRO / AI Voice Audio / Fx|Dynamics|EQ
+  [ok] 44.1 kHz stereo: processa sem NaN, pico -6.30 dBFS, latencia 97 amostras
+  [ok] 44.1 kHz mono  : processa sem NaN, pico -6.30 dBFS, latencia 97 amostras
+  [ok] 48.0 kHz stereo: processa sem NaN, pico -6.34 dBFS, latencia 103 amostras
+  [ok] 48.0 kHz mono  : processa sem NaN, pico -6.34 dBFS, latencia 103 amostras
+  [ok] presets de fabrica visiveis ao host (8): ELEVENLABS INSPIRED, AI METALLIC, AI WARM, AI NARRATOR, AI RADIO, AI DEEP, AI CRYSTAL, AI NATURAL
+  [ok] parametros automatizaveis (13): AI VOICE AMOUNT, AI CHARACTER, METALLIC, WARMTH, CLARITY, PRESENCE, SMOOTH, DEPTH, DE-ESSER, COMPRESSION, OUTPUT, BYPASS, Program
+  [ok] parametro de bypass exposto ao host
+  [ok] preset AI DEEP aplicado (DEPTH = 90 %)
+  [ok] estado salvo e restaurado (858 bytes)
+  [ok] interface criada (1080 x 690)
+  [ok] 88.2 kHz stereo: processa sem NaN, pico -6.29 dBFS, latencia 163 amostras
+  [ok] 88.2 kHz mono  : processa sem NaN, pico -6.29 dBFS, latencia 163 amostras
+  [ok] 96.0 kHz stereo: processa sem NaN, pico -6.30 dBFS, latencia 175 amostras
+  [ok] 96.0 kHz mono  : processa sem NaN, pico -6.30 dBFS, latencia 175 amostras
+HOST TEST OK (0 falhas)

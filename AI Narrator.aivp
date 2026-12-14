@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AIVoicePro>
+  <PARAM id="amount" value="80"/>
+  <PARAM id="character" value="60"/>
+  <PARAM id="metallic" value="20"/>
+  <PARAM id="warmth" value="60"/>
+  <PARAM id="clarity" value="55"/>
+  <PARAM id="presence" value="55"/>
+  <PARAM id="smooth" value="65"/>
+  <PARAM id="depth" value="65"/>
+  <PARAM id="deesser" value="55"/>
+  <PARAM id="compression" value="70"/>
+  <PARAM id="output" value="0"/>
+</AIVoicePro>
