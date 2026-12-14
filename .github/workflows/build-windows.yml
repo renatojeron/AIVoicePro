@@ -1,0 +1,40 @@
+name: Build Windows VST3
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configurar
+        run: cmake -B build -A x64 -DAIVP_BUILD_TESTS=ON -DAIVP_STANDALONE=ON
+
+      - name: Compilar
+        run: cmake --build build --config Release --parallel
+
+      - name: Testar
+        run: build\Release\AIVoiceProOfflineTest.exe nenhum.wav .
+        shell: cmd
+
+      - name: Instalar Inno Setup
+        run: choco install innosetup --no-progress -y
+
+      - name: Gerar instalador
+        run: |
+          $iscc = (Get-ChildItem "C:\Program Files (x86)\Inno Setup *\ISCC.exe" | Select-Object -First 1).FullName
+          & $iscc AIVoicePro.iss
+        shell: pwsh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AIVoicePro-VST3-Windows-x64
+          path: build/AIVoicePro_artefacts/Release/VST3/
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AIVoicePro-Setup-Windows-x64
+          path: dist/*.exe
